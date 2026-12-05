@@ -1,0 +1,44 @@
+
+{
+    "circuit_id": "CIR_TEST_001",
+    "components": [
+        {
+            "id": "BAT1",
+            "type": "battery",
+            "pins": ["positive", "negative"]
+        },
+        {
+            "id": "R1",
+            "type": "resistor",
+            "pins": ["1", "2"]
+        },
+        {
+            "id": "LED1",
+            "type": "led",
+            "pins": ["anode", "cathode"]
+        }
+    ],
+    "nets": [
+        {
+            "id": "N1",
+            "terminals": [
+                {"component": "BAT1", "pin": "positive"},
+                {"component": "R1", "pin": "1"}
+            ]
+        },
+        {
+            "id": "N2",
+            "terminals": [
+                {"component": "R1", "pin": "2"},
+                {"component": "LED1", "pin": "anode"}
+            ]
+        },
+        {
+            "id": "N3",
+            "terminals": [
+                {"component": "LED1", "pin": "cathode"},
+                {"component": "BAT1", "pin": "negative"}
+            ]
+        }
+    ]
+}

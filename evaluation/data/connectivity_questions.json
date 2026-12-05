@@ -1,0 +1,182 @@
+[
+    {
+        "question_id": "CONN_001",
+        "question": "Do terminal BAT1.positive and terminal R1.1 belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "N1",
+        "terminals": [
+            "BAT1.positive",
+            "R1.1"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_002",
+        "question": "Do terminal BAT1.positive and terminal R1.2 belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "BAT1.positive",
+            "R1.2"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_003",
+        "question": "Do terminal BAT1.positive and terminal LED1.anode belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "BAT1.positive",
+            "LED1.anode"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_004",
+        "question": "Do terminal BAT1.positive and terminal LED1.cathode belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "BAT1.positive",
+            "LED1.cathode"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_005",
+        "question": "Do terminal BAT1.positive and terminal BAT1.negative belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "BAT1.positive",
+            "BAT1.negative"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_006",
+        "question": "Do terminal R1.1 and terminal R1.2 belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "R1.1",
+            "R1.2"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_007",
+        "question": "Do terminal R1.1 and terminal LED1.anode belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "R1.1",
+            "LED1.anode"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_008",
+        "question": "Do terminal R1.1 and terminal LED1.cathode belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "R1.1",
+            "LED1.cathode"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_009",
+        "question": "Do terminal R1.1 and terminal BAT1.negative belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "R1.1",
+            "BAT1.negative"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_010",
+        "question": "Do terminal R1.2 and terminal LED1.anode belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "N2",
+        "terminals": [
+            "R1.2",
+            "LED1.anode"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_011",
+        "question": "Do terminal R1.2 and terminal LED1.cathode belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "R1.2",
+            "LED1.cathode"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_012",
+        "question": "Do terminal R1.2 and terminal BAT1.negative belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "R1.2",
+            "BAT1.negative"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_013",
+        "question": "Do terminal LED1.anode and terminal LED1.cathode belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "LED1.anode",
+            "LED1.cathode"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_014",
+        "question": "Do terminal LED1.anode and terminal BAT1.negative belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "LED1.anode",
+            "BAT1.negative"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net"
+    },
+    {
+        "question_id": "CONN_015",
+        "question": "Do terminal LED1.cathode and terminal BAT1.negative belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "N3",
+        "terminals": [
+            "LED1.cathode",
+            "BAT1.negative"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net"
+    }
+]

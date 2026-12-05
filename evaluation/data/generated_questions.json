@@ -1,0 +1,23 @@
+[
+    {
+        "question_id": "Q001",
+        "question": "How many components are present in the circuit?",
+        "reference_answer": "4",
+        "difficulty": "easy",
+        "question_type": "component_count"
+    },
+    {
+        "question_id": "Q002",
+        "question": "What types of components are present in the circuit?",
+        "reference_answer": "battery, led, resistor, switch",
+        "difficulty": "easy",
+        "question_type": "component_types"
+    },
+    {
+        "question_id": "Q003",
+        "question": "What are the identifiers of the circuit components?",
+        "reference_answer": "R1, LED1, BAT1, SW1",
+        "difficulty": "easy",
+        "question_type": "component_identification"
+    }
+]

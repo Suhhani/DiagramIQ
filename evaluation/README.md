@@ -159,9 +159,40 @@ The research will investigate whether multimodal AI models can:
 - [ ] Implement question generation.
 - [ ] Implement reference answer validation.
 - [ ] Implement VLM integration.
-- [ ] Implement evaluation metrics.
-- [ ] Implement error analysis.
+- [x] Implement offline `same_net` scoring and response categorization.
+- [ ] Implement additional metrics and visual error analysis.
 - [ ] Test complete evaluation pipeline.
+
+### Offline `same_net` scoring
+
+The offline scorer consumes saved predictions in a JSON array (or an object
+with a `predictions` array). Each record uses `task_id`, `model`, and either
+`response` or `prediction`:
+
+```json
+[
+  {
+    "task_id": "CIR_TEST_001_CONN_001",
+    "model": "example-model",
+    "response": "Yes"
+  }
+]
+```
+
+Run it from the repository root:
+
+```powershell
+python -m evaluation.evaluation.evaluator --predictions evaluation/data/predictions.json
+```
+
+The task file defaults to
+`evaluation/data/integration_connectivity_tasks.json`; the report defaults to
+`evaluation/data/results/offline_scoring_report.json`. Override either with
+`--tasks` or `--output`. Clear Yes/No and Boolean responses are normalized.
+Accuracy is correct responses divided by expected model-task pairs, with
+incorrect, unparseable, and missing responses counted as not correct. An
+explicitly empty predictions array produces a report with `accuracy: null`;
+a missing or zero-byte input file produces a clear error.
 
 ## 10. Safety and Reliability
 

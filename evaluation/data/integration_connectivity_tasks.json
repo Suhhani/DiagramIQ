@@ -1,0 +1,2744 @@
+[
+  {
+    "task_id": "CIR_TEST_001_CONN_001",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal BAT1.positive and terminal R1.1 belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "easy",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "BAT1.positive",
+        "R1.1"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": true
+    },
+    "evidence_node_ids": [
+      "BAT1.positive",
+      "R1.1",
+      "N1"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_BAT1_positive",
+      "E_TERM_NET_BAT1_positive_N1",
+      "E_COMP_TERM_R1_1",
+      "E_TERM_NET_R1_1_N1"
+    ],
+    "source_question_id": "CONN_001",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_002",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal BAT1.positive and terminal R1.2 belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "medium",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "BAT1.positive",
+        "R1.2"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": false
+    },
+    "evidence_node_ids": [
+      "BAT1.positive",
+      "R1.2",
+      "N1",
+      "N2"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_BAT1_positive",
+      "E_TERM_NET_BAT1_positive_N1",
+      "E_COMP_TERM_R1_2",
+      "E_TERM_NET_R1_2_N2"
+    ],
+    "source_question_id": "CONN_002",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_003",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal BAT1.positive and terminal LED1.anode belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "medium",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "BAT1.positive",
+        "LED1.anode"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": false
+    },
+    "evidence_node_ids": [
+      "BAT1.positive",
+      "LED1.anode",
+      "N1",
+      "N2"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_BAT1_positive",
+      "E_TERM_NET_BAT1_positive_N1",
+      "E_COMP_TERM_LED1_anode",
+      "E_TERM_NET_LED1_anode_N2"
+    ],
+    "source_question_id": "CONN_003",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_004",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal BAT1.positive and terminal LED1.cathode belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "medium",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "BAT1.positive",
+        "LED1.cathode"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": false
+    },
+    "evidence_node_ids": [
+      "BAT1.positive",
+      "LED1.cathode",
+      "N1",
+      "N3"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_BAT1_positive",
+      "E_TERM_NET_BAT1_positive_N1",
+      "E_COMP_TERM_LED1_cathode",
+      "E_TERM_NET_LED1_cathode_N3"
+    ],
+    "source_question_id": "CONN_004",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_005",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal BAT1.positive and terminal BAT1.negative belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "medium",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "BAT1.positive",
+        "BAT1.negative"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": false
+    },
+    "evidence_node_ids": [
+      "BAT1.positive",
+      "BAT1.negative",
+      "N1",
+      "N3"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_BAT1_positive",
+      "E_TERM_NET_BAT1_positive_N1",
+      "E_COMP_TERM_BAT1_negative",
+      "E_TERM_NET_BAT1_negative_N3"
+    ],
+    "source_question_id": "CONN_005",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_006",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal R1.1 and terminal R1.2 belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "medium",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "R1.1",
+        "R1.2"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": false
+    },
+    "evidence_node_ids": [
+      "R1.1",
+      "R1.2",
+      "N1",
+      "N2"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_R1_1",
+      "E_TERM_NET_R1_1_N1",
+      "E_COMP_TERM_R1_2",
+      "E_TERM_NET_R1_2_N2"
+    ],
+    "source_question_id": "CONN_006",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_007",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal R1.1 and terminal LED1.anode belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "medium",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "R1.1",
+        "LED1.anode"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": false
+    },
+    "evidence_node_ids": [
+      "R1.1",
+      "LED1.anode",
+      "N1",
+      "N2"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_R1_1",
+      "E_TERM_NET_R1_1_N1",
+      "E_COMP_TERM_LED1_anode",
+      "E_TERM_NET_LED1_anode_N2"
+    ],
+    "source_question_id": "CONN_007",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_008",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal R1.1 and terminal LED1.cathode belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "medium",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "R1.1",
+        "LED1.cathode"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": false
+    },
+    "evidence_node_ids": [
+      "R1.1",
+      "LED1.cathode",
+      "N1",
+      "N3"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_R1_1",
+      "E_TERM_NET_R1_1_N1",
+      "E_COMP_TERM_LED1_cathode",
+      "E_TERM_NET_LED1_cathode_N3"
+    ],
+    "source_question_id": "CONN_008",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_009",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal R1.1 and terminal BAT1.negative belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "medium",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "R1.1",
+        "BAT1.negative"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": false
+    },
+    "evidence_node_ids": [
+      "R1.1",
+      "BAT1.negative",
+      "N1",
+      "N3"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_R1_1",
+      "E_TERM_NET_R1_1_N1",
+      "E_COMP_TERM_BAT1_negative",
+      "E_TERM_NET_BAT1_negative_N3"
+    ],
+    "source_question_id": "CONN_009",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_010",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal R1.2 and terminal LED1.anode belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "easy",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "R1.2",
+        "LED1.anode"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": true
+    },
+    "evidence_node_ids": [
+      "R1.2",
+      "LED1.anode",
+      "N2"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_R1_2",
+      "E_TERM_NET_R1_2_N2",
+      "E_COMP_TERM_LED1_anode",
+      "E_TERM_NET_LED1_anode_N2"
+    ],
+    "source_question_id": "CONN_010",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_011",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal R1.2 and terminal LED1.cathode belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "medium",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "R1.2",
+        "LED1.cathode"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": false
+    },
+    "evidence_node_ids": [
+      "R1.2",
+      "LED1.cathode",
+      "N2",
+      "N3"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_R1_2",
+      "E_TERM_NET_R1_2_N2",
+      "E_COMP_TERM_LED1_cathode",
+      "E_TERM_NET_LED1_cathode_N3"
+    ],
+    "source_question_id": "CONN_011",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_012",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal R1.2 and terminal BAT1.negative belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "medium",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "R1.2",
+        "BAT1.negative"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": false
+    },
+    "evidence_node_ids": [
+      "R1.2",
+      "BAT1.negative",
+      "N2",
+      "N3"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_R1_2",
+      "E_TERM_NET_R1_2_N2",
+      "E_COMP_TERM_BAT1_negative",
+      "E_TERM_NET_BAT1_negative_N3"
+    ],
+    "source_question_id": "CONN_012",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_013",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal LED1.anode and terminal LED1.cathode belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "medium",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "LED1.anode",
+        "LED1.cathode"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": false
+    },
+    "evidence_node_ids": [
+      "LED1.anode",
+      "LED1.cathode",
+      "N2",
+      "N3"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_LED1_anode",
+      "E_TERM_NET_LED1_anode_N2",
+      "E_COMP_TERM_LED1_cathode",
+      "E_TERM_NET_LED1_cathode_N3"
+    ],
+    "source_question_id": "CONN_013",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_014",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal LED1.anode and terminal BAT1.negative belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "medium",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "LED1.anode",
+        "BAT1.negative"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": false
+    },
+    "evidence_node_ids": [
+      "LED1.anode",
+      "BAT1.negative",
+      "N2",
+      "N3"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_LED1_anode",
+      "E_TERM_NET_LED1_anode_N2",
+      "E_COMP_TERM_BAT1_negative",
+      "E_TERM_NET_BAT1_negative_N3"
+    ],
+    "source_question_id": "CONN_014",
+    "verification_status": "verified"
+  },
+  {
+    "task_id": "CIR_TEST_001_CONN_015",
+    "circuit_id": "CIR_TEST_001",
+    "image": null,
+    "question": "Do terminal LED1.cathode and terminal BAT1.negative belong to the same electrical node?",
+    "question_type": "same_net",
+    "difficulty": "easy",
+    "graph": {
+      "nodes": [
+        {
+          "id": "BAT1",
+          "label": "BAT1",
+          "type": "component"
+        },
+        {
+          "id": "BAT1.positive",
+          "label": "BAT1.positive",
+          "type": "terminal"
+        },
+        {
+          "id": "BAT1.negative",
+          "label": "BAT1.negative",
+          "type": "terminal"
+        },
+        {
+          "id": "R1",
+          "label": "R1",
+          "type": "component"
+        },
+        {
+          "id": "R1.1",
+          "label": "R1.1",
+          "type": "terminal"
+        },
+        {
+          "id": "R1.2",
+          "label": "R1.2",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1",
+          "label": "LED1",
+          "type": "component"
+        },
+        {
+          "id": "LED1.anode",
+          "label": "LED1.anode",
+          "type": "terminal"
+        },
+        {
+          "id": "LED1.cathode",
+          "label": "LED1.cathode",
+          "type": "terminal"
+        },
+        {
+          "id": "N1",
+          "label": "N1",
+          "type": "net"
+        },
+        {
+          "id": "N2",
+          "label": "N2",
+          "type": "net"
+        },
+        {
+          "id": "N3",
+          "label": "N3",
+          "type": "net"
+        }
+      ],
+      "edges": [
+        {
+          "id": "E_COMP_TERM_BAT1_positive",
+          "source": "BAT1",
+          "target": "BAT1.positive",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_BAT1_negative",
+          "source": "BAT1",
+          "target": "BAT1.negative",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_1",
+          "source": "R1",
+          "target": "R1.1",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_R1_2",
+          "source": "R1",
+          "target": "R1.2",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_anode",
+          "source": "LED1",
+          "target": "LED1.anode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_COMP_TERM_LED1_cathode",
+          "source": "LED1",
+          "target": "LED1.cathode",
+          "type": "component_to_terminal",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_positive_N1",
+          "source": "BAT1.positive",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_1_N1",
+          "source": "R1.1",
+          "target": "N1",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_R1_2_N2",
+          "source": "R1.2",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_anode_N2",
+          "source": "LED1.anode",
+          "target": "N2",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_LED1_cathode_N3",
+          "source": "LED1.cathode",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        },
+        {
+          "id": "E_TERM_NET_BAT1_negative_N3",
+          "source": "BAT1.negative",
+          "target": "N3",
+          "type": "terminal_to_net",
+          "condition": null
+        }
+      ]
+    },
+    "query": {
+      "operation": "same_net",
+      "terminals": [
+        "LED1.cathode",
+        "BAT1.negative"
+      ]
+    },
+    "ground_truth": {
+      "answer_type": "boolean",
+      "answer": true
+    },
+    "evidence_node_ids": [
+      "LED1.cathode",
+      "BAT1.negative",
+      "N3"
+    ],
+    "evidence_edge_ids": [
+      "E_COMP_TERM_LED1_cathode",
+      "E_TERM_NET_LED1_cathode_N3",
+      "E_COMP_TERM_BAT1_negative",
+      "E_TERM_NET_BAT1_negative_N3"
+    ],
+    "source_question_id": "CONN_015",
+    "verification_status": "verified"
+  }
+]
