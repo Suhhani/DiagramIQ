@@ -10,3 +10,14 @@ evaluation/data/evaluation_history.json
 evaluation/question_generation_backup/
 frontend/node_modules/
 frontend/dist/
+# Local-only unused assets and source dump
+DIAGRAMIQ_SOURCE.txt
+frontend/src/assets/hero.png
+frontend/src/assets/react.svg
+frontend/src/assets/vite.svg
+frontend/public/icons.svg
+# Local-only unused starter assets
+/src/assets/hero.png
+/src/assets/react.svg
+/src/assets/vite.svg
+/public/icons.svg

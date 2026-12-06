@@ -35,6 +35,7 @@ export interface ConnectivityQuestion {
   net_id: string | null;
   terminals: string[];
   difficulty: Difficulty;
+  circuit_id?: string;
   question_type: string;
 }
 

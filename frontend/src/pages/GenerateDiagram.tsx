@@ -1,12 +1,37 @@
+
 import { useState } from "react";
 import { Workflow } from "lucide-react";
+import { generateDiagrams } from "../services/api";
+import type { GeneratedDiagram } from "../services/api";
 
 export default function GenerateDiagram() {
   const [difficulty, setDifficulty] = useState("Beginner");
-  const [quantity, setQuantity] = useState("5");
+  const [quantity, setQuantity] = useState("1");
   const [circuitType, setCircuitType] = useState("Series circuit");
   const [instructions, setInstructions] = useState("");
-  const [requested, setRequested] = useState(false);
+  const [diagrams, setDiagrams] = useState<GeneratedDiagram[]>([]);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+
+  async function handleGenerate() {
+    setLoading(true);
+    setError("");
+    setDiagrams([]);
+
+    try {
+      const result = await generateDiagrams({
+        circuit_type: circuitType,
+        difficulty,
+        quantity: Number(quantity),
+        instructions,
+      });
+      setDiagrams(result);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Generation failed");
+    } finally {
+      setLoading(false);
+    }
+  }
 
   return (
     <div className="generate-page">
@@ -14,26 +39,20 @@ export default function GenerateDiagram() {
         <span className="eyebrow">VISUAL TASK FACTORY</span>
         <h2>Generate circuit diagrams</h2>
         <p>
-          Configure your requirements to prepare synthetic low-voltage
-          electronic circuit diagrams for visual reasoning research.
+          Generate synthetic circuit-style SVG previews for visual reasoning
+          research. These previews are not yet netlist-verified.
         </p>
       </div>
 
       <div className="generate-grid">
         <section className="panel generator-form">
           <div className="panel-heading">
-            <div>
-              <h3>Diagram configuration</h3>
-              <p>Define your generation parameters</p>
-            </div>
+            <div><h3>Diagram configuration</h3><p>Define generation parameters</p></div>
           </div>
 
           <label className="field">
             <span>Circuit category</span>
-            <select
-              value={circuitType}
-              onChange={(e) => setCircuitType(e.target.value)}
-            >
+            <select value={circuitType} onChange={(e) => setCircuitType(e.target.value)}>
               <option>Series circuit</option>
               <option>Parallel circuit</option>
               <option>Series-parallel circuit</option>
@@ -45,10 +64,7 @@ export default function GenerateDiagram() {
 
           <label className="field">
             <span>Difficulty level</span>
-            <select
-              value={difficulty}
-              onChange={(e) => setDifficulty(e.target.value)}
-            >
+            <select value={difficulty} onChange={(e) => setDifficulty(e.target.value)}>
               <option>Beginner</option>
               <option>Intermediate</option>
               <option>Advanced</option>
@@ -57,10 +73,7 @@ export default function GenerateDiagram() {
 
           <label className="field">
             <span>Number of diagrams</span>
-            <select
-              value={quantity}
-              onChange={(e) => setQuantity(e.target.value)}
-            >
+            <select value={quantity} onChange={(e) => setQuantity(e.target.value)}>
               <option value="1">1 diagram</option>
               <option value="5">5 diagrams</option>
               <option value="10">10 diagrams</option>
@@ -69,71 +82,49 @@ export default function GenerateDiagram() {
           </label>
 
           <label className="field">
-            <span>Additional instructions (optional)</span>
+            <span>Additional instructions</span>
             <textarea
               value={instructions}
               onChange={(e) => setInstructions(e.target.value)}
-              placeholder="Describe any specific components, connections or circuit requirements..."
               rows={4}
+              placeholder="Optional generation notes..."
             />
           </label>
 
-          <button
-            className="primary-button"
-            onClick={() => setRequested(true)}
-          >
-            Prepare generation request
-            <span>→</span>
+          <button className="primary-button" onClick={handleGenerate} disabled={loading}>
+            {loading ? "Generating..." : "Generate diagrams"}
+            <Workflow size={16} />
           </button>
-
-          {requested && (
-            <div className="generation-message">
-              <strong>Configuration prepared!</strong>
-              <p>
-                {quantity} {circuitType.toLowerCase()} diagram(s),
-                {` ${difficulty.toLowerCase()} level.`}
-              </p>
-              <small>
-                Backend generation integration is the next step.
-              </small>
-            </div>
-          )}
+          {error && <p>{error}</p>}
         </section>
 
         <section className="panel preview-panel">
           <div className="panel-heading">
-            <div>
-              <h3>Diagram preview</h3>
-              <p>Generation workspace</p>
-            </div>
-            <span className="status-pill">PREVIEW</span>
+            <div><h3>Diagram previews</h3><p>{diagrams.length} generated</p></div>
+            <span className="status-pill">SYNTHETIC</span>
           </div>
 
-          <div className="diagram-empty">
-            <div className="diagram-empty-icon">
-              <Workflow size={35} />
+          {diagrams.length ? (
+            diagrams.map((diagram) => (
+              <article key={diagram.id} className="panel">
+                <h4>{diagram.circuit_type} — {diagram.difficulty}</h4>
+                <img
+                  className="result-image"
+                  src={diagram.image_data}
+                  alt={`${diagram.circuit_type} synthetic preview`}
+                />
+                <small className="viewer-note">
+                  {diagram.id} · {diagram.verification_status}
+                </small>
+              </article>
+            ))
+          ) : (
+            <div className="diagram-empty">
+              <div className="diagram-empty-icon"><Workflow size={35} /></div>
+              <h3>Your diagrams will appear here</h3>
+              <p>Choose your settings and select Generate diagrams.</p>
             </div>
-            <h3>Your diagrams will appear here</h3>
-            <p>
-              Configure your circuit parameters and prepare a generation
-              request to continue.
-            </p>
-          </div>
-
-          <div className="preview-details">
-            <div>
-              <span>Circuit type</span>
-              <strong>{circuitType}</strong>
-            </div>
-            <div>
-              <span>Difficulty</span>
-              <strong>{difficulty}</strong>
-            </div>
-            <div>
-              <span>Quantity</span>
-              <strong>{quantity}</strong>
-            </div>
-          </div>
+          )}
         </section>
       </div>
     </div>

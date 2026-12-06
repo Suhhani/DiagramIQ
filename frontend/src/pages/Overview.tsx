@@ -23,8 +23,27 @@ interface OverviewData {
   metrics: Metric[];
   stages: PipelineStage[];
   recent_experiments: Experiment[];
+  performance: Performance;
 }
-
+interface Performance {
+  attempts: number;
+  correct: number;
+  incorrect: number;
+  unparseable: number;
+  accuracy: number | null;
+  unique_questions: number;
+  unique_correct: number;
+  unique_accuracy: number | null;
+  precision: number;
+  recall: number;
+  f1_score: number;
+  confusion_matrix: {
+    true_positive: number;
+    true_negative: number;
+    false_positive: number;
+    false_negative: number;
+  };
+}
 export default function Overview({
   onNavigate,
 }: {
@@ -104,7 +123,52 @@ export default function Overview({
           </article>
         ))}
       </section>
+      {data?.performance && (
+  <section className="panel">
+    <div className="panel-heading">
+      <div>
+        <h3>Model performance evaluation</h3>
+        <p>Qwen2.5-VL 3B · Ollama · Local inference</p>
+      </div>
+    </div>
 
+    <div className="stats-grid stats-grid-three">
+      <article className="stat-card">
+        <span>Attempt accuracy</span>
+        <strong>{data.performance.accuracy ?? "N/A"}%</strong>
+        <small>{data.performance.attempts} evaluation attempts</small>
+      </article>
+      <article className="stat-card">
+        <span>Unique-question accuracy</span>
+        <strong>{data.performance.unique_accuracy ?? "N/A"}%</strong>
+        <small>{data.performance.unique_questions} distinct questions</small>
+      </article>
+      <article className="stat-card">
+        <span>F1-score</span>
+        <strong>{data.performance.f1_score}%</strong>
+        <small>Yes treated as the positive class</small>
+      </article>
+    </div>
+
+    <table className="data-table">
+      <tbody>
+        <tr><td>Correct</td><td>{data.performance.correct}</td></tr>
+        <tr><td>Incorrect</td><td>{data.performance.incorrect}</td></tr>
+        <tr><td>Unparseable</td><td>{data.performance.unparseable}</td></tr>
+        <tr><td>Precision</td><td>{data.performance.precision}%</td></tr>
+        <tr><td>Recall</td><td>{data.performance.recall}%</td></tr>
+        <tr><td>True positives</td><td>{data.performance.confusion_matrix.true_positive}</td></tr>
+        <tr><td>True negatives</td><td>{data.performance.confusion_matrix.true_negative}</td></tr>
+        <tr><td>False positives</td><td>{data.performance.confusion_matrix.false_positive}</td></tr>
+        <tr><td>False negatives</td><td>{data.performance.confusion_matrix.false_negative}</td></tr>
+      </tbody>
+    </table>
+    <small className="viewer-note">
+      Unique-question metrics use the latest saved evaluation for each question.
+      Results are preliminary until a sufficiently large test set is evaluated.
+    </small>
+  </section>
+)}
       <section className="lower-grid">
         <article className="panel workflow-panel">
           <div className="panel-heading">
