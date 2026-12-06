@@ -591,3 +591,146 @@ button { cursor: pointer; }
   .auth-brand h1 { letter-spacing: 5px; }
 }
 
+.generate-page {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+.generate-intro h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 27px;
+  margin: 9px 0;
+}
+
+.generate-intro p {
+  color: #967464;
+  font-size: 12px;
+  line-height: 1.8;
+  max-width: 650px;
+}
+
+.generate-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.generator-form,
+.preview-panel {
+  padding: 25px;
+}
+
+.field select,
+.field textarea {
+  width: 100%;
+  border: 1px solid #EAD8CA;
+  border-radius: 9px;
+  background: #FFFDF8;
+  color: #694B3F;
+  padding: 12px;
+  outline: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+}
+
+.field select:focus,
+.field textarea:focus {
+  border-color: #967464;
+  box-shadow: 0 0 0 3px rgba(150,116,100,.10);
+}
+
+.field textarea {
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.diagram-empty {
+  min-height: 280px;
+  border: 1px dashed #DDBDB5;
+  background: #FBF7F1;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px;
+}
+
+.diagram-empty-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  background: #EAD8CA;
+  color: #694B3F;
+  margin-bottom: 13px;
+}
+
+.diagram-empty h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 17px;
+}
+
+.diagram-empty p {
+  max-width: 280px;
+  font-size: 11px;
+  line-height: 1.8;
+  color: #967464;
+}
+
+.preview-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.preview-details div {
+  background: #F5EFE5;
+  border-radius: 9px;
+  padding: 12px;
+  min-width: 0;
+}
+
+.preview-details span,
+.preview-details strong {
+  display: block;
+  font-size: 10px;
+}
+
+.preview-details span {
+  color: #967464;
+  margin-bottom: 7px;
+}
+
+.preview-details strong {
+  overflow-wrap: anywhere;
+}
+
+.generation-message {
+  background: #F2E7DE;
+  border: 1px solid #DDBDB5;
+  border-radius: 10px;
+  margin-top: 17px;
+  padding: 14px;
+  font-size: 12px;
+}
+
+.generation-message p {
+  margin: 7px 0;
+}
+
+.generation-message small {
+  color: #967464;
+}
+
+@media (max-width: 850px) {
+  .generate-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
