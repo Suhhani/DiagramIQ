@@ -13,6 +13,12 @@ import type { Page } from "./types";
 import { navigation } from "./config/navigation";
 import GenerateDiagram from "./pages/GenerateDiagram";
 import Overview from "./pages/Overview";
+import CircuitDataset from "./pages/CircuitDataset";
+import QuestionGeneration from "./pages/QuestionGeneration";
+import EvidenceVerification from "./pages/EvidenceVerification";
+import ModelEvaluation from "./pages/ModelEvaluation";
+import Settings from "./pages/Settings";
+
 
 function App() {
   const [screen, setScreen] = useState<"auth" | "dashboard">("auth");
@@ -252,9 +258,28 @@ function App() {
 
           {activePage === "Overview" ? (
              <Overview onNavigate={setActivePage} />
-           ) : activePage === "Generate Diagram" ? (
-             <GenerateDiagram />
-           ) : (
+                      ) : activePage === "Generate Diagram" ? (
+            <GenerateDiagram />
+                      ) : activePage === "Circuit Dataset" ? (
+            <CircuitDataset />
+                      ) : activePage === "Visual Question Generation" ? (
+            <QuestionGeneration />
+                      ) : activePage === "Evidence Verification" ? (
+            <EvidenceVerification />
+            ) : activePage === "AI Model Evaluation" ? (
+            <ModelEvaluation />
+          ) : activePage === "Settings" ? (
+            <Settings
+              name={name}
+              username={username}
+              contact={contact}
+              onLogout={() => {
+                setScreen("auth");
+                setAuthMode("login");
+                setPassword("");
+              }}
+            />
+          ) : (
              <section className="panel module-placeholder">
               <div className="empty-icon">
                 <PageIcon size={27} />

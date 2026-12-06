@@ -4,9 +4,6 @@ import {
   ScanSearch,
   BrainCircuit,
   ShieldCheck,
-  Activity,
-  ChartNoAxesCombined,
-  FileText,
   Settings,
   Workflow,
 } from "lucide-react";
@@ -19,9 +16,6 @@ export const navigation: { name: Page; icon: LucideIcon }[] = [
   { name: "Visual Question Generation", icon: ScanSearch },
   { name: "AI Model Evaluation", icon: BrainCircuit },
   { name: "Evidence Verification", icon: ShieldCheck },
-  { name: "Robustness Testing", icon: Activity },
-  { name: "Results & Analytics", icon: ChartNoAxesCombined },
-  { name: "Research Reports", icon: FileText },
-  { name: "Settings", icon: Settings },
   { name: "Generate Diagram", icon: Workflow },
+  { name: "Settings", icon: Settings },
 ];

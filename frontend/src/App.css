@@ -759,3 +759,116 @@ button { cursor: pointer; }
 @media (max-width: 390px) {
   .stats-grid-three { grid-template-columns: 1fr; }
 }
+
+.dataset-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.data-table th {
+  text-align: left;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #967464;
+  padding: 10px 12px;
+  border-bottom: 1px solid #EADFD4;
+}
+
+.data-table td {
+  padding: 12px;
+  border-bottom: 1px solid #F0E8E1;
+}
+
+.question-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.question-search,
+.question-select {
+  height: 38px;
+  border: 1px solid #EAD8CA;
+  border-radius: 8px;
+  background: #FFFDF8;
+  color: #694B3F;
+  padding: 0 12px;
+  font-size: 12px;
+  font-family: inherit;
+  outline: none;
+}
+
+.question-search { flex: 1; min-width: 180px; }
+
+.table-scroll { overflow-x: auto; }
+
+.answer-chip {
+  display: inline-block;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  border: 1px dashed #967464;
+  background: #FBF7F1;
+  color: #694B3F;
+}
+.answer-yes { background: #DDEBD9; color: #3F6B3A; border-color: #3F6B3A; }
+.answer-no  { background: #F4D9D4; color: #9A3B30; border-color: #9A3B30; }
+.evidence-question {
+  margin: 14px 0 10px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.evidence-conclusion {
+  margin-top: 16px;
+  font-size: 12px;
+  line-height: 1.7;
+  background: #F2E7DE;
+  border: 1px solid #DDBDB5;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.model-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 12px;
+  color: #967464;
+  margin-bottom: 16px;
+}
+
+.primary-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.result-image {
+  display: block;
+  max-width: 100%;
+  max-height: 260px;
+  margin: 0 auto 10px;
+  background: #fff;
+  border: 1px solid #EADFD4;
+  border-radius: 10px;
+}
+
+.prediction-chip {
+  display: inline-block;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  border: 1px solid #967464;
+  background: #FFFDF8;
+  color: #694B3F;
+}
