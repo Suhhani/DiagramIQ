@@ -1,0 +1,3829 @@
+[
+    {
+        "question_id": "CI2N_003_CONN_001",
+        "question": "Do terminal Voltage_1.Negative and terminal Res_2.Pos belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "Res_2.Pos"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "Res_2.Pos"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "Res_2.Pos",
+            "GND",
+            "VDD"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_Res_2_Pos_VDD"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_002",
+        "question": "Do terminal Voltage_1.Negative and terminal Res_3.Pos belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "Res_3.Pos"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "Res_3.Pos"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "Res_3.Pos",
+            "GND",
+            "VDD"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_Res_3_Pos_VDD"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_003",
+        "question": "Do terminal Voltage_1.Negative and terminal Current_1.Out belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "Current_1.Out"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "Current_1.Out"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "Current_1.Out",
+            "GND",
+            "VSS"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_Current_1_Out_VSS"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_004",
+        "question": "Do terminal Voltage_1.Negative and terminal Res_1.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "Res_1.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "Res_1.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "Res_1.Neg",
+            "GND",
+            "VSS"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_Res_1_Neg_VSS"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_005",
+        "question": "Do terminal Voltage_1.Negative and terminal NMOS_2.Drain belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "NMOS_2.Drain"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "NMOS_2.Drain"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "NMOS_2.Drain",
+            "GND",
+            "net1"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_NMOS_2_Drain_net1"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_006",
+        "question": "Do terminal Voltage_1.Negative and terminal Res_3.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "Res_3.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "Res_3.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "Res_3.Neg",
+            "GND",
+            "net1"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_Res_3_Neg_net1"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_007",
+        "question": "Do terminal Voltage_1.Negative and terminal NMOS_1.Drain belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "NMOS_1.Drain"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "NMOS_1.Drain"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "NMOS_1.Drain",
+            "GND",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_NMOS_1_Drain_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_008",
+        "question": "Do terminal Voltage_1.Negative and terminal Res_2.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "Res_2.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "Res_2.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "Res_2.Neg",
+            "GND",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_Res_2_Neg_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_009",
+        "question": "Do terminal Voltage_1.Negative and terminal Current_1.In belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "Current_1.In"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "Current_1.In"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "Current_1.In",
+            "GND",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_Current_1_In_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_010",
+        "question": "Do terminal Voltage_1.Negative and terminal NMOS_1.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "NMOS_1.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "NMOS_1.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "NMOS_1.Source",
+            "GND",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_NMOS_1_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_011",
+        "question": "Do terminal Voltage_1.Negative and terminal NMOS_2.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "NMOS_2.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "NMOS_2.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "NMOS_2.Source",
+            "GND",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_NMOS_2_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_012",
+        "question": "Do terminal Voltage_1.Negative and terminal Res_1.Pos belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "Res_1.Pos"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "Res_1.Pos"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "Res_1.Pos",
+            "GND",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_Res_1_Pos_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_013",
+        "question": "Do terminal Voltage_1.Negative and terminal NMOS_1.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "NMOS_1.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "NMOS_1.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "NMOS_1.Gate",
+            "GND",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_NMOS_1_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_014",
+        "question": "Do terminal Voltage_1.Negative and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "NMOS_2.Gate",
+            "GND",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_015",
+        "question": "Do terminal Voltage_1.Negative and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Voltage_1.Negative",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Voltage_1.Negative",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Voltage_1.Negative",
+            "Voltage_1.Positive",
+            "GND",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Voltage_1_Negative_GND",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_016",
+        "question": "Do terminal Res_2.Pos and terminal Res_3.Pos belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "VDD",
+        "terminals": [
+            "Res_2.Pos",
+            "Res_3.Pos"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "Res_3.Pos"
+            ]
+        },
+        "ground_truth": "Yes",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "Res_3.Pos",
+            "VDD"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_Res_3_Pos_VDD"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_017",
+        "question": "Do terminal Res_2.Pos and terminal Current_1.Out belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Pos",
+            "Current_1.Out"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "Current_1.Out"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "Current_1.Out",
+            "VDD",
+            "VSS"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_Current_1_Out_VSS"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_018",
+        "question": "Do terminal Res_2.Pos and terminal Res_1.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Pos",
+            "Res_1.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "Res_1.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "Res_1.Neg",
+            "VDD",
+            "VSS"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_Res_1_Neg_VSS"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_019",
+        "question": "Do terminal Res_2.Pos and terminal NMOS_2.Drain belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Pos",
+            "NMOS_2.Drain"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "NMOS_2.Drain"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "NMOS_2.Drain",
+            "VDD",
+            "net1"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_NMOS_2_Drain_net1"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_020",
+        "question": "Do terminal Res_2.Pos and terminal Res_3.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Pos",
+            "Res_3.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "Res_3.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "Res_3.Neg",
+            "VDD",
+            "net1"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_Res_3_Neg_net1"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_021",
+        "question": "Do terminal Res_2.Pos and terminal NMOS_1.Drain belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Pos",
+            "NMOS_1.Drain"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "NMOS_1.Drain"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "NMOS_1.Drain",
+            "VDD",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_NMOS_1_Drain_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_022",
+        "question": "Do terminal Res_2.Pos and terminal Res_2.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Pos",
+            "Res_2.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "Res_2.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "Res_2.Neg",
+            "VDD",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_Res_2_Neg_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_023",
+        "question": "Do terminal Res_2.Pos and terminal Current_1.In belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Pos",
+            "Current_1.In"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "Current_1.In"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "Current_1.In",
+            "VDD",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_Current_1_In_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_024",
+        "question": "Do terminal Res_2.Pos and terminal NMOS_1.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Pos",
+            "NMOS_1.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "NMOS_1.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "NMOS_1.Source",
+            "VDD",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_NMOS_1_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_025",
+        "question": "Do terminal Res_2.Pos and terminal NMOS_2.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Pos",
+            "NMOS_2.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "NMOS_2.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "NMOS_2.Source",
+            "VDD",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_NMOS_2_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_026",
+        "question": "Do terminal Res_2.Pos and terminal Res_1.Pos belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Pos",
+            "Res_1.Pos"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "Res_1.Pos"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "Res_1.Pos",
+            "VDD",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_Res_1_Pos_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_027",
+        "question": "Do terminal Res_2.Pos and terminal NMOS_1.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Pos",
+            "NMOS_1.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "NMOS_1.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "NMOS_1.Gate",
+            "VDD",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_NMOS_1_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_028",
+        "question": "Do terminal Res_2.Pos and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Pos",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "NMOS_2.Gate",
+            "VDD",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_029",
+        "question": "Do terminal Res_2.Pos and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Pos",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Pos",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Pos",
+            "Voltage_1.Positive",
+            "VDD",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Pos_VDD",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_030",
+        "question": "Do terminal Res_3.Pos and terminal Current_1.Out belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Pos",
+            "Current_1.Out"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Pos",
+                "Current_1.Out"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Pos",
+            "Current_1.Out",
+            "VDD",
+            "VSS"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Pos_VDD",
+            "E_TERM_NET_Current_1_Out_VSS"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_031",
+        "question": "Do terminal Res_3.Pos and terminal Res_1.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Pos",
+            "Res_1.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Pos",
+                "Res_1.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Pos",
+            "Res_1.Neg",
+            "VDD",
+            "VSS"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Pos_VDD",
+            "E_TERM_NET_Res_1_Neg_VSS"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_032",
+        "question": "Do terminal Res_3.Pos and terminal NMOS_2.Drain belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Pos",
+            "NMOS_2.Drain"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Pos",
+                "NMOS_2.Drain"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Pos",
+            "NMOS_2.Drain",
+            "VDD",
+            "net1"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Pos_VDD",
+            "E_TERM_NET_NMOS_2_Drain_net1"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_033",
+        "question": "Do terminal Res_3.Pos and terminal Res_3.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Pos",
+            "Res_3.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Pos",
+                "Res_3.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Pos",
+            "Res_3.Neg",
+            "VDD",
+            "net1"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Pos_VDD",
+            "E_TERM_NET_Res_3_Neg_net1"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_034",
+        "question": "Do terminal Res_3.Pos and terminal NMOS_1.Drain belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Pos",
+            "NMOS_1.Drain"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Pos",
+                "NMOS_1.Drain"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Pos",
+            "NMOS_1.Drain",
+            "VDD",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Pos_VDD",
+            "E_TERM_NET_NMOS_1_Drain_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_035",
+        "question": "Do terminal Res_3.Pos and terminal Res_2.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Pos",
+            "Res_2.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Pos",
+                "Res_2.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Pos",
+            "Res_2.Neg",
+            "VDD",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Pos_VDD",
+            "E_TERM_NET_Res_2_Neg_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_036",
+        "question": "Do terminal Res_3.Pos and terminal Current_1.In belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Pos",
+            "Current_1.In"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Pos",
+                "Current_1.In"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Pos",
+            "Current_1.In",
+            "VDD",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Pos_VDD",
+            "E_TERM_NET_Current_1_In_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_037",
+        "question": "Do terminal Res_3.Pos and terminal NMOS_1.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Pos",
+            "NMOS_1.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Pos",
+                "NMOS_1.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Pos",
+            "NMOS_1.Source",
+            "VDD",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Pos_VDD",
+            "E_TERM_NET_NMOS_1_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_038",
+        "question": "Do terminal Res_3.Pos and terminal NMOS_2.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Pos",
+            "NMOS_2.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Pos",
+                "NMOS_2.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Pos",
+            "NMOS_2.Source",
+            "VDD",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Pos_VDD",
+            "E_TERM_NET_NMOS_2_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_039",
+        "question": "Do terminal Res_3.Pos and terminal Res_1.Pos belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Pos",
+            "Res_1.Pos"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Pos",
+                "Res_1.Pos"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Pos",
+            "Res_1.Pos",
+            "VDD",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Pos_VDD",
+            "E_TERM_NET_Res_1_Pos_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_040",
+        "question": "Do terminal Res_3.Pos and terminal NMOS_1.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Pos",
+            "NMOS_1.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Pos",
+                "NMOS_1.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Pos",
+            "NMOS_1.Gate",
+            "VDD",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Pos_VDD",
+            "E_TERM_NET_NMOS_1_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_041",
+        "question": "Do terminal Res_3.Pos and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Pos",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Pos",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Pos",
+            "NMOS_2.Gate",
+            "VDD",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Pos_VDD",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_042",
+        "question": "Do terminal Res_3.Pos and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Pos",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Pos",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Pos",
+            "Voltage_1.Positive",
+            "VDD",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Pos_VDD",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_043",
+        "question": "Do terminal Current_1.Out and terminal Res_1.Neg belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "VSS",
+        "terminals": [
+            "Current_1.Out",
+            "Res_1.Neg"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.Out",
+                "Res_1.Neg"
+            ]
+        },
+        "ground_truth": "Yes",
+        "evidence_node_ids": [
+            "Current_1.Out",
+            "Res_1.Neg",
+            "VSS"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_Out_VSS",
+            "E_TERM_NET_Res_1_Neg_VSS"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_044",
+        "question": "Do terminal Current_1.Out and terminal NMOS_2.Drain belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.Out",
+            "NMOS_2.Drain"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.Out",
+                "NMOS_2.Drain"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.Out",
+            "NMOS_2.Drain",
+            "VSS",
+            "net1"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_Out_VSS",
+            "E_TERM_NET_NMOS_2_Drain_net1"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_045",
+        "question": "Do terminal Current_1.Out and terminal Res_3.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.Out",
+            "Res_3.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.Out",
+                "Res_3.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.Out",
+            "Res_3.Neg",
+            "VSS",
+            "net1"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_Out_VSS",
+            "E_TERM_NET_Res_3_Neg_net1"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_046",
+        "question": "Do terminal Current_1.Out and terminal NMOS_1.Drain belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.Out",
+            "NMOS_1.Drain"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.Out",
+                "NMOS_1.Drain"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.Out",
+            "NMOS_1.Drain",
+            "VSS",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_Out_VSS",
+            "E_TERM_NET_NMOS_1_Drain_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_047",
+        "question": "Do terminal Current_1.Out and terminal Res_2.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.Out",
+            "Res_2.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.Out",
+                "Res_2.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.Out",
+            "Res_2.Neg",
+            "VSS",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_Out_VSS",
+            "E_TERM_NET_Res_2_Neg_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_048",
+        "question": "Do terminal Current_1.Out and terminal Current_1.In belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.Out",
+            "Current_1.In"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.Out",
+                "Current_1.In"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.Out",
+            "Current_1.In",
+            "VSS",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_Out_VSS",
+            "E_TERM_NET_Current_1_In_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_049",
+        "question": "Do terminal Current_1.Out and terminal NMOS_1.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.Out",
+            "NMOS_1.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.Out",
+                "NMOS_1.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.Out",
+            "NMOS_1.Source",
+            "VSS",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_Out_VSS",
+            "E_TERM_NET_NMOS_1_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_050",
+        "question": "Do terminal Current_1.Out and terminal NMOS_2.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.Out",
+            "NMOS_2.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.Out",
+                "NMOS_2.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.Out",
+            "NMOS_2.Source",
+            "VSS",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_Out_VSS",
+            "E_TERM_NET_NMOS_2_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_051",
+        "question": "Do terminal Current_1.Out and terminal Res_1.Pos belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.Out",
+            "Res_1.Pos"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.Out",
+                "Res_1.Pos"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.Out",
+            "Res_1.Pos",
+            "VSS",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_Out_VSS",
+            "E_TERM_NET_Res_1_Pos_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_052",
+        "question": "Do terminal Current_1.Out and terminal NMOS_1.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.Out",
+            "NMOS_1.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.Out",
+                "NMOS_1.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.Out",
+            "NMOS_1.Gate",
+            "VSS",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_Out_VSS",
+            "E_TERM_NET_NMOS_1_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_053",
+        "question": "Do terminal Current_1.Out and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.Out",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.Out",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.Out",
+            "NMOS_2.Gate",
+            "VSS",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_Out_VSS",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_054",
+        "question": "Do terminal Current_1.Out and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.Out",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.Out",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.Out",
+            "Voltage_1.Positive",
+            "VSS",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_Out_VSS",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_055",
+        "question": "Do terminal Res_1.Neg and terminal NMOS_2.Drain belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Neg",
+            "NMOS_2.Drain"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Neg",
+                "NMOS_2.Drain"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Neg",
+            "NMOS_2.Drain",
+            "VSS",
+            "net1"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Neg_VSS",
+            "E_TERM_NET_NMOS_2_Drain_net1"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_056",
+        "question": "Do terminal Res_1.Neg and terminal Res_3.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Neg",
+            "Res_3.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Neg",
+                "Res_3.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Neg",
+            "Res_3.Neg",
+            "VSS",
+            "net1"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Neg_VSS",
+            "E_TERM_NET_Res_3_Neg_net1"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_057",
+        "question": "Do terminal Res_1.Neg and terminal NMOS_1.Drain belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Neg",
+            "NMOS_1.Drain"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Neg",
+                "NMOS_1.Drain"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Neg",
+            "NMOS_1.Drain",
+            "VSS",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Neg_VSS",
+            "E_TERM_NET_NMOS_1_Drain_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_058",
+        "question": "Do terminal Res_1.Neg and terminal Res_2.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Neg",
+            "Res_2.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Neg",
+                "Res_2.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Neg",
+            "Res_2.Neg",
+            "VSS",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Neg_VSS",
+            "E_TERM_NET_Res_2_Neg_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_059",
+        "question": "Do terminal Res_1.Neg and terminal Current_1.In belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Neg",
+            "Current_1.In"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Neg",
+                "Current_1.In"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Neg",
+            "Current_1.In",
+            "VSS",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Neg_VSS",
+            "E_TERM_NET_Current_1_In_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_060",
+        "question": "Do terminal Res_1.Neg and terminal NMOS_1.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Neg",
+            "NMOS_1.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Neg",
+                "NMOS_1.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Neg",
+            "NMOS_1.Source",
+            "VSS",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Neg_VSS",
+            "E_TERM_NET_NMOS_1_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_061",
+        "question": "Do terminal Res_1.Neg and terminal NMOS_2.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Neg",
+            "NMOS_2.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Neg",
+                "NMOS_2.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Neg",
+            "NMOS_2.Source",
+            "VSS",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Neg_VSS",
+            "E_TERM_NET_NMOS_2_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_062",
+        "question": "Do terminal Res_1.Neg and terminal Res_1.Pos belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Neg",
+            "Res_1.Pos"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Neg",
+                "Res_1.Pos"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Neg",
+            "Res_1.Pos",
+            "VSS",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Neg_VSS",
+            "E_TERM_NET_Res_1_Pos_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_063",
+        "question": "Do terminal Res_1.Neg and terminal NMOS_1.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Neg",
+            "NMOS_1.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Neg",
+                "NMOS_1.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Neg",
+            "NMOS_1.Gate",
+            "VSS",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Neg_VSS",
+            "E_TERM_NET_NMOS_1_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_064",
+        "question": "Do terminal Res_1.Neg and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Neg",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Neg",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Neg",
+            "NMOS_2.Gate",
+            "VSS",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Neg_VSS",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_065",
+        "question": "Do terminal Res_1.Neg and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Neg",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Neg",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Neg",
+            "Voltage_1.Positive",
+            "VSS",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Neg_VSS",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_066",
+        "question": "Do terminal NMOS_2.Drain and terminal Res_3.Neg belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "net1",
+        "terminals": [
+            "NMOS_2.Drain",
+            "Res_3.Neg"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Drain",
+                "Res_3.Neg"
+            ]
+        },
+        "ground_truth": "Yes",
+        "evidence_node_ids": [
+            "NMOS_2.Drain",
+            "Res_3.Neg",
+            "net1"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Drain_net1",
+            "E_TERM_NET_Res_3_Neg_net1"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_067",
+        "question": "Do terminal NMOS_2.Drain and terminal NMOS_1.Drain belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_2.Drain",
+            "NMOS_1.Drain"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Drain",
+                "NMOS_1.Drain"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_2.Drain",
+            "NMOS_1.Drain",
+            "net1",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Drain_net1",
+            "E_TERM_NET_NMOS_1_Drain_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_068",
+        "question": "Do terminal NMOS_2.Drain and terminal Res_2.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_2.Drain",
+            "Res_2.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Drain",
+                "Res_2.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_2.Drain",
+            "Res_2.Neg",
+            "net1",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Drain_net1",
+            "E_TERM_NET_Res_2_Neg_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_069",
+        "question": "Do terminal NMOS_2.Drain and terminal Current_1.In belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_2.Drain",
+            "Current_1.In"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Drain",
+                "Current_1.In"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_2.Drain",
+            "Current_1.In",
+            "net1",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Drain_net1",
+            "E_TERM_NET_Current_1_In_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_070",
+        "question": "Do terminal NMOS_2.Drain and terminal NMOS_1.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_2.Drain",
+            "NMOS_1.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Drain",
+                "NMOS_1.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_2.Drain",
+            "NMOS_1.Source",
+            "net1",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Drain_net1",
+            "E_TERM_NET_NMOS_1_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_071",
+        "question": "Do terminal NMOS_2.Drain and terminal NMOS_2.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_2.Drain",
+            "NMOS_2.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Drain",
+                "NMOS_2.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_2.Drain",
+            "NMOS_2.Source",
+            "net1",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Drain_net1",
+            "E_TERM_NET_NMOS_2_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_072",
+        "question": "Do terminal NMOS_2.Drain and terminal Res_1.Pos belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_2.Drain",
+            "Res_1.Pos"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Drain",
+                "Res_1.Pos"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_2.Drain",
+            "Res_1.Pos",
+            "net1",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Drain_net1",
+            "E_TERM_NET_Res_1_Pos_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_073",
+        "question": "Do terminal NMOS_2.Drain and terminal NMOS_1.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_2.Drain",
+            "NMOS_1.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Drain",
+                "NMOS_1.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_2.Drain",
+            "NMOS_1.Gate",
+            "net1",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Drain_net1",
+            "E_TERM_NET_NMOS_1_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_074",
+        "question": "Do terminal NMOS_2.Drain and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_2.Drain",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Drain",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_2.Drain",
+            "NMOS_2.Gate",
+            "net1",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Drain_net1",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_075",
+        "question": "Do terminal NMOS_2.Drain and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_2.Drain",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Drain",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_2.Drain",
+            "Voltage_1.Positive",
+            "net1",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Drain_net1",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_076",
+        "question": "Do terminal Res_3.Neg and terminal NMOS_1.Drain belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Neg",
+            "NMOS_1.Drain"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Neg",
+                "NMOS_1.Drain"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Neg",
+            "NMOS_1.Drain",
+            "net1",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Neg_net1",
+            "E_TERM_NET_NMOS_1_Drain_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_077",
+        "question": "Do terminal Res_3.Neg and terminal Res_2.Neg belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Neg",
+            "Res_2.Neg"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Neg",
+                "Res_2.Neg"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Neg",
+            "Res_2.Neg",
+            "net1",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Neg_net1",
+            "E_TERM_NET_Res_2_Neg_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_078",
+        "question": "Do terminal Res_3.Neg and terminal Current_1.In belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Neg",
+            "Current_1.In"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Neg",
+                "Current_1.In"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Neg",
+            "Current_1.In",
+            "net1",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Neg_net1",
+            "E_TERM_NET_Current_1_In_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_079",
+        "question": "Do terminal Res_3.Neg and terminal NMOS_1.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Neg",
+            "NMOS_1.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Neg",
+                "NMOS_1.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Neg",
+            "NMOS_1.Source",
+            "net1",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Neg_net1",
+            "E_TERM_NET_NMOS_1_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_080",
+        "question": "Do terminal Res_3.Neg and terminal NMOS_2.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Neg",
+            "NMOS_2.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Neg",
+                "NMOS_2.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Neg",
+            "NMOS_2.Source",
+            "net1",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Neg_net1",
+            "E_TERM_NET_NMOS_2_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_081",
+        "question": "Do terminal Res_3.Neg and terminal Res_1.Pos belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Neg",
+            "Res_1.Pos"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Neg",
+                "Res_1.Pos"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Neg",
+            "Res_1.Pos",
+            "net1",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Neg_net1",
+            "E_TERM_NET_Res_1_Pos_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_082",
+        "question": "Do terminal Res_3.Neg and terminal NMOS_1.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Neg",
+            "NMOS_1.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Neg",
+                "NMOS_1.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Neg",
+            "NMOS_1.Gate",
+            "net1",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Neg_net1",
+            "E_TERM_NET_NMOS_1_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_083",
+        "question": "Do terminal Res_3.Neg and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Neg",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Neg",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Neg",
+            "NMOS_2.Gate",
+            "net1",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Neg_net1",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_084",
+        "question": "Do terminal Res_3.Neg and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_3.Neg",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_3.Neg",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_3.Neg",
+            "Voltage_1.Positive",
+            "net1",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_3_Neg_net1",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_085",
+        "question": "Do terminal NMOS_1.Drain and terminal Res_2.Neg belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "net2",
+        "terminals": [
+            "NMOS_1.Drain",
+            "Res_2.Neg"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Drain",
+                "Res_2.Neg"
+            ]
+        },
+        "ground_truth": "Yes",
+        "evidence_node_ids": [
+            "NMOS_1.Drain",
+            "Res_2.Neg",
+            "net2"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Drain_net2",
+            "E_TERM_NET_Res_2_Neg_net2"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_086",
+        "question": "Do terminal NMOS_1.Drain and terminal Current_1.In belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_1.Drain",
+            "Current_1.In"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Drain",
+                "Current_1.In"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_1.Drain",
+            "Current_1.In",
+            "net2",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Drain_net2",
+            "E_TERM_NET_Current_1_In_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_087",
+        "question": "Do terminal NMOS_1.Drain and terminal NMOS_1.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_1.Drain",
+            "NMOS_1.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Drain",
+                "NMOS_1.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_1.Drain",
+            "NMOS_1.Source",
+            "net2",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Drain_net2",
+            "E_TERM_NET_NMOS_1_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_088",
+        "question": "Do terminal NMOS_1.Drain and terminal NMOS_2.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_1.Drain",
+            "NMOS_2.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Drain",
+                "NMOS_2.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_1.Drain",
+            "NMOS_2.Source",
+            "net2",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Drain_net2",
+            "E_TERM_NET_NMOS_2_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_089",
+        "question": "Do terminal NMOS_1.Drain and terminal Res_1.Pos belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_1.Drain",
+            "Res_1.Pos"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Drain",
+                "Res_1.Pos"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_1.Drain",
+            "Res_1.Pos",
+            "net2",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Drain_net2",
+            "E_TERM_NET_Res_1_Pos_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_090",
+        "question": "Do terminal NMOS_1.Drain and terminal NMOS_1.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_1.Drain",
+            "NMOS_1.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Drain",
+                "NMOS_1.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_1.Drain",
+            "NMOS_1.Gate",
+            "net2",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Drain_net2",
+            "E_TERM_NET_NMOS_1_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_091",
+        "question": "Do terminal NMOS_1.Drain and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_1.Drain",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Drain",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_1.Drain",
+            "NMOS_2.Gate",
+            "net2",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Drain_net2",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_092",
+        "question": "Do terminal NMOS_1.Drain and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_1.Drain",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Drain",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_1.Drain",
+            "Voltage_1.Positive",
+            "net2",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Drain_net2",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_093",
+        "question": "Do terminal Res_2.Neg and terminal Current_1.In belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Neg",
+            "Current_1.In"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Neg",
+                "Current_1.In"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Neg",
+            "Current_1.In",
+            "net2",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Neg_net2",
+            "E_TERM_NET_Current_1_In_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_094",
+        "question": "Do terminal Res_2.Neg and terminal NMOS_1.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Neg",
+            "NMOS_1.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Neg",
+                "NMOS_1.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Neg",
+            "NMOS_1.Source",
+            "net2",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Neg_net2",
+            "E_TERM_NET_NMOS_1_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_095",
+        "question": "Do terminal Res_2.Neg and terminal NMOS_2.Source belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Neg",
+            "NMOS_2.Source"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Neg",
+                "NMOS_2.Source"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Neg",
+            "NMOS_2.Source",
+            "net2",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Neg_net2",
+            "E_TERM_NET_NMOS_2_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_096",
+        "question": "Do terminal Res_2.Neg and terminal Res_1.Pos belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Neg",
+            "Res_1.Pos"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Neg",
+                "Res_1.Pos"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Neg",
+            "Res_1.Pos",
+            "net2",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Neg_net2",
+            "E_TERM_NET_Res_1_Pos_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_097",
+        "question": "Do terminal Res_2.Neg and terminal NMOS_1.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Neg",
+            "NMOS_1.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Neg",
+                "NMOS_1.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Neg",
+            "NMOS_1.Gate",
+            "net2",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Neg_net2",
+            "E_TERM_NET_NMOS_1_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_098",
+        "question": "Do terminal Res_2.Neg and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Neg",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Neg",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Neg",
+            "NMOS_2.Gate",
+            "net2",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Neg_net2",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_099",
+        "question": "Do terminal Res_2.Neg and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_2.Neg",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_2.Neg",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_2.Neg",
+            "Voltage_1.Positive",
+            "net2",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_2_Neg_net2",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_100",
+        "question": "Do terminal Current_1.In and terminal NMOS_1.Source belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "net3",
+        "terminals": [
+            "Current_1.In",
+            "NMOS_1.Source"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.In",
+                "NMOS_1.Source"
+            ]
+        },
+        "ground_truth": "Yes",
+        "evidence_node_ids": [
+            "Current_1.In",
+            "NMOS_1.Source",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_In_net3",
+            "E_TERM_NET_NMOS_1_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_101",
+        "question": "Do terminal Current_1.In and terminal NMOS_2.Source belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "net3",
+        "terminals": [
+            "Current_1.In",
+            "NMOS_2.Source"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.In",
+                "NMOS_2.Source"
+            ]
+        },
+        "ground_truth": "Yes",
+        "evidence_node_ids": [
+            "Current_1.In",
+            "NMOS_2.Source",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_In_net3",
+            "E_TERM_NET_NMOS_2_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_102",
+        "question": "Do terminal Current_1.In and terminal Res_1.Pos belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "net3",
+        "terminals": [
+            "Current_1.In",
+            "Res_1.Pos"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.In",
+                "Res_1.Pos"
+            ]
+        },
+        "ground_truth": "Yes",
+        "evidence_node_ids": [
+            "Current_1.In",
+            "Res_1.Pos",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_In_net3",
+            "E_TERM_NET_Res_1_Pos_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_103",
+        "question": "Do terminal Current_1.In and terminal NMOS_1.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.In",
+            "NMOS_1.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.In",
+                "NMOS_1.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.In",
+            "NMOS_1.Gate",
+            "net3",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_In_net3",
+            "E_TERM_NET_NMOS_1_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_104",
+        "question": "Do terminal Current_1.In and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.In",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.In",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.In",
+            "NMOS_2.Gate",
+            "net3",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_In_net3",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_105",
+        "question": "Do terminal Current_1.In and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Current_1.In",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Current_1.In",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Current_1.In",
+            "Voltage_1.Positive",
+            "net3",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Current_1_In_net3",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_106",
+        "question": "Do terminal NMOS_1.Source and terminal NMOS_2.Source belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "net3",
+        "terminals": [
+            "NMOS_1.Source",
+            "NMOS_2.Source"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Source",
+                "NMOS_2.Source"
+            ]
+        },
+        "ground_truth": "Yes",
+        "evidence_node_ids": [
+            "NMOS_1.Source",
+            "NMOS_2.Source",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Source_net3",
+            "E_TERM_NET_NMOS_2_Source_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_107",
+        "question": "Do terminal NMOS_1.Source and terminal Res_1.Pos belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "net3",
+        "terminals": [
+            "NMOS_1.Source",
+            "Res_1.Pos"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Source",
+                "Res_1.Pos"
+            ]
+        },
+        "ground_truth": "Yes",
+        "evidence_node_ids": [
+            "NMOS_1.Source",
+            "Res_1.Pos",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Source_net3",
+            "E_TERM_NET_Res_1_Pos_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_108",
+        "question": "Do terminal NMOS_1.Source and terminal NMOS_1.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_1.Source",
+            "NMOS_1.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Source",
+                "NMOS_1.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_1.Source",
+            "NMOS_1.Gate",
+            "net3",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Source_net3",
+            "E_TERM_NET_NMOS_1_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_109",
+        "question": "Do terminal NMOS_1.Source and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_1.Source",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Source",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_1.Source",
+            "NMOS_2.Gate",
+            "net3",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Source_net3",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_110",
+        "question": "Do terminal NMOS_1.Source and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_1.Source",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Source",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_1.Source",
+            "Voltage_1.Positive",
+            "net3",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Source_net3",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_111",
+        "question": "Do terminal NMOS_2.Source and terminal Res_1.Pos belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "net3",
+        "terminals": [
+            "NMOS_2.Source",
+            "Res_1.Pos"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Source",
+                "Res_1.Pos"
+            ]
+        },
+        "ground_truth": "Yes",
+        "evidence_node_ids": [
+            "NMOS_2.Source",
+            "Res_1.Pos",
+            "net3"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Source_net3",
+            "E_TERM_NET_Res_1_Pos_net3"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_112",
+        "question": "Do terminal NMOS_2.Source and terminal NMOS_1.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_2.Source",
+            "NMOS_1.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Source",
+                "NMOS_1.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_2.Source",
+            "NMOS_1.Gate",
+            "net3",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Source_net3",
+            "E_TERM_NET_NMOS_1_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_113",
+        "question": "Do terminal NMOS_2.Source and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_2.Source",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Source",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_2.Source",
+            "NMOS_2.Gate",
+            "net3",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Source_net3",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_114",
+        "question": "Do terminal NMOS_2.Source and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "NMOS_2.Source",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Source",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "NMOS_2.Source",
+            "Voltage_1.Positive",
+            "net3",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Source_net3",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_115",
+        "question": "Do terminal Res_1.Pos and terminal NMOS_1.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Pos",
+            "NMOS_1.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Pos",
+                "NMOS_1.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Pos",
+            "NMOS_1.Gate",
+            "net3",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Pos_net3",
+            "E_TERM_NET_NMOS_1_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_116",
+        "question": "Do terminal Res_1.Pos and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Pos",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Pos",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Pos",
+            "NMOS_2.Gate",
+            "net3",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Pos_net3",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_117",
+        "question": "Do terminal Res_1.Pos and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "No",
+        "net_id": null,
+        "terminals": [
+            "Res_1.Pos",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "medium",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "Res_1.Pos",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "No",
+        "evidence_node_ids": [
+            "Res_1.Pos",
+            "Voltage_1.Positive",
+            "net3",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_Res_1_Pos_net3",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_118",
+        "question": "Do terminal NMOS_1.Gate and terminal NMOS_2.Gate belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "net4",
+        "terminals": [
+            "NMOS_1.Gate",
+            "NMOS_2.Gate"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Gate",
+                "NMOS_2.Gate"
+            ]
+        },
+        "ground_truth": "Yes",
+        "evidence_node_ids": [
+            "NMOS_1.Gate",
+            "NMOS_2.Gate",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Gate_net4",
+            "E_TERM_NET_NMOS_2_Gate_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_119",
+        "question": "Do terminal NMOS_1.Gate and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "net4",
+        "terminals": [
+            "NMOS_1.Gate",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_1.Gate",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "Yes",
+        "evidence_node_ids": [
+            "NMOS_1.Gate",
+            "Voltage_1.Positive",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_1_Gate_net4",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    },
+    {
+        "question_id": "CI2N_003_CONN_120",
+        "question": "Do terminal NMOS_2.Gate and terminal Voltage_1.Positive belong to the same electrical node?",
+        "reference_answer": "Yes",
+        "net_id": "net4",
+        "terminals": [
+            "NMOS_2.Gate",
+            "Voltage_1.Positive"
+        ],
+        "difficulty": "easy",
+        "question_type": "same_net",
+        "circuit_id": "CI2N_003",
+        "query": {
+            "operation": "same_net",
+            "terminals": [
+                "NMOS_2.Gate",
+                "Voltage_1.Positive"
+            ]
+        },
+        "ground_truth": "Yes",
+        "evidence_node_ids": [
+            "NMOS_2.Gate",
+            "Voltage_1.Positive",
+            "net4"
+        ],
+        "evidence_edge_ids": [
+            "E_TERM_NET_NMOS_2_Gate_net4",
+            "E_TERM_NET_Voltage_1_Positive_net4"
+        ],
+        "verification_status": "verified_from_netlist"
+    }
+]

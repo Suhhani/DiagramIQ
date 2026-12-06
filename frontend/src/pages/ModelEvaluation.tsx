@@ -1,12 +1,22 @@
+
 import { useEffect, useState } from "react";
-import { loadQuestions } from "../services/api";
+import {
+  loadQuestions,
+  checkBackendHealth,
+  evaluateQuestion,
+  getCircuitImageUrl,
+} from "../services/api";
+
 import type {
   ConnectivityQuestion,
+  EvaluationResult,
+} from "../services/api";
+
+import type {
   EvalResult,
   ModelOption,
 } from "../types";
 
-// Availability is false until a real backend check exists.
 const models: ModelOption[] = [
   {
     id: "qwen2.5-vl-3b",
@@ -20,8 +30,10 @@ const models: ModelOption[] = [
 export default function ModelEvaluation() {
   const [questions, setQuestions] = useState<ConnectivityQuestion[]>([]);
   const [selectedId, setSelectedId] = useState("");
-  const [modelId, setModelId] = useState(models[0].id);
+  const [modelAvailable, setModelAvailable] = useState(false);
+  const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [evaluation, setEvaluation] = useState<EvaluationResult | null>(null);
 
   useEffect(() => {
     loadQuestions()
@@ -30,9 +42,46 @@ export default function ModelEvaluation() {
         if (q.length > 0) setSelectedId(q[0].question_id);
       })
       .catch((e: Error) => setError(e.message));
+
+    checkBackendHealth()
+      .then((data) => {
+        setModelAvailable(data.status === "connected");
+      })
+      .catch(() => {
+        setModelAvailable(false);
+      });
   }, []);
 
-  if (error) {
+  const question = questions.find(
+    (q) => q.question_id === selectedId
+  );
+
+  const model = models[0];
+
+  async function runEvaluation() {
+    if (!question) return;
+
+    setLoading(true);
+    setError("");
+    setEvaluation(null);
+
+    try {
+      const result = await evaluateQuestion(question);
+      setEvaluation(result);
+    } catch (e) {
+      setError(
+        e instanceof Error ? e.message : "Evaluation failed"
+      );
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  const result: EvalResult = evaluation
+    ? evaluation.result
+    : "Missing";
+
+  if (error && questions.length === 0) {
     return (
       <section className="panel">
         <h3>Could not load questions</h3>
@@ -40,13 +89,6 @@ export default function ModelEvaluation() {
       </section>
     );
   }
-
-  const question = questions.find((q) => q.question_id === selectedId);
-  const model = models.find((m) => m.id === modelId) ?? models[0];
-
-  // No model response exists yet, so the result stays empty.
-  const modelResponse: string | null = null;
-  const result: EvalResult = "Missing";
 
   return (
     <div className="dataset-page">
@@ -62,7 +104,11 @@ export default function ModelEvaluation() {
           <span>Question</span>
           <select
             value={selectedId}
-            onChange={(e) => setSelectedId(e.target.value)}
+            onChange={(e) => {
+              setSelectedId(e.target.value);
+              setEvaluation(null);
+              setError("");
+            }}
           >
             {questions.map((q) => (
               <option key={q.question_id} value={q.question_id}>
@@ -74,12 +120,8 @@ export default function ModelEvaluation() {
 
         <label className="field">
           <span>Model</span>
-          <select value={modelId} onChange={(e) => setModelId(e.target.value)}>
-            {models.map((m) => (
-              <option key={m.id} value={m.id}>
-                {m.name}
-              </option>
-            ))}
+          <select value={model.id} disabled>
+            <option value={model.id}>{model.name}</option>
           </select>
         </label>
 
@@ -88,22 +130,22 @@ export default function ModelEvaluation() {
           <span>{model.location}</span>
           <span
             className={`status-badge ${
-              model.available ? "badge-success" : "badge-neutral"
+              modelAvailable ? "badge-success" : "badge-neutral"
             }`}
           >
-            {model.available ? "Available" : "Not connected"}
+            {modelAvailable ? "Available" : "Not connected"}
           </span>
         </div>
 
         <button
           className="primary-button compact"
-          disabled={!model.available}
-          title={
-            model.available ? "" : "Model backend is not connected yet"
-          }
+          disabled={!modelAvailable || !question || loading}
+          onClick={runEvaluation}
         >
-          Run evaluation
+          {loading ? "Evaluating..." : "Run evaluation"}
         </button>
+
+        {error && <p>{error}</p>}
       </section>
 
       {question && (
@@ -113,13 +155,15 @@ export default function ModelEvaluation() {
               <h3>Result</h3>
               <p>{question.question_id}</p>
             </div>
-            <span className="status-badge badge-neutral">{result}</span>
+            <span className="status-badge badge-neutral">
+              {result}
+            </span>
           </div>
 
           <img
             className="result-image"
-            src="/data/example_circuit.svg"
-            alt="Example circuit schematic"
+            src={getCircuitImageUrl()}
+            alt="CI2N circuit schematic"
           />
 
           <p className="evidence-question">{question.question}</p>
@@ -134,7 +178,7 @@ export default function ModelEvaluation() {
                 <td>Model response</td>
                 <td>
                   <span className="prediction-chip">
-                    {modelResponse ?? "No response yet"}
+                    {evaluation?.model_response ?? "No response yet"}
                   </span>
                 </td>
               </tr>
@@ -153,14 +197,19 @@ export default function ModelEvaluation() {
                 </td>
               </tr>
               <tr>
+                <td>Prediction</td>
+                <td>{evaluation?.prediction ?? "Pending"}</td>
+              </tr>
+              <tr>
                 <td>Evaluation result</td>
                 <td>{result}</td>
               </tr>
             </tbody>
           </table>
+
           <small className="viewer-note">
-            The model receives only the image and the question. The reference
-            answer is used only for comparison after the model responds.
+            The model receives only the image and question.
+            The reference answer is used only for comparison.
           </small>
         </section>
       )}
