@@ -733,4 +733,29 @@ button { cursor: pointer; }
     grid-template-columns: 1fr;
   }
 }
+/* Status badges */
+.status-badge {
+  margin-left: auto;
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.badge-neutral { background: #F2E7DE; color: #967464; }
+.badge-warning { background: #F8EBCB; color: #8A6417; }
+.badge-success { background: #DDEBD9; color: #3F6B3A; }
+.badge-error   { background: #F4D9D4; color: #9A3B30; }
 
+.stats-grid-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.stats-grid-three .stat-card strong { font-size: 20px; }
+
+.step-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.step-text small { color: #B09A8C; font-size: 10px; }
+
+@media (max-width: 1000px) {
+  .stats-grid-three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 390px) {
+  .stats-grid-three { grid-template-columns: 1fr; }
+}

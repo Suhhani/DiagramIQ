@@ -1,7 +1,6 @@
 import { useState } from "react";
 import {
   LayoutDashboard,
-  BrainCircuit,
   Bell,
   ChevronDown,
   ArrowRight,
@@ -13,6 +12,7 @@ import "./App.css";
 import type { Page } from "./types";
 import { navigation } from "./config/navigation";
 import GenerateDiagram from "./pages/GenerateDiagram";
+import Overview from "./pages/Overview";
 
 function App() {
   const [screen, setScreen] = useState<"auth" | "dashboard">("auth");
@@ -251,108 +251,11 @@ function App() {
           </div>
 
           {activePage === "Overview" ? (
-            <>
-              <section className="research-banner">
-                <div className="banner-copy">
-                  <span className="banner-label">RESEARCH PROJECT</span>
-                  <h2>
-                    Understanding visual
-                    <br />
-                    reasoning in circuits.
-                  </h2>
-                  <p>
-                    Generate visual questions, verify circuit connectivity
-                    and evaluate the reasoning capabilities of AI models.
-                  </p>
-                  <button
-                    className="banner-button"
-                    onClick={() => setActivePage("Generate Diagram")}
-                  >
-                    Explore workspace <ArrowRight size={16} />
-                  </button>
-                </div>
-                <div className="circuit-art" aria-hidden="true">
-                  <div className="circuit-circle circle-one" />
-                  <div className="circuit-circle circle-two" />
-                  <div className="circuit-line line-one" />
-                  <div className="circuit-line line-two" />
-                  <div className="circuit-node node-one" />
-                  <div className="circuit-node node-two" />
-                  <div className="circuit-node node-three" />
-                  <div className="circuit-chip">V</div>
-                </div>
-              </section>
-
-              <div className="section-heading">
-                <div>
-                  <h2>Research overview</h2>
-                  <p>Your project at a glance</p>
-                </div>
-              </div>
-
-              <section className="stats-grid">
-                {[
-                  ["Diagrams generated", "—", "Awaiting dataset integration"],
-                  ["Tasks created", "—", "Awaiting task pipeline"],
-                  ["Models evaluated", "—", "Awaiting model integration"],
-                  ["Evaluation accuracy", "—", "Awaiting verified results"],
-                ].map(([title, value, note]) => (
-                  <article className="stat-card" key={title}>
-                    <span>{title}</span>
-                    <strong>{value}</strong>
-                    <small>{note}</small>
-                  </article>
-                ))}
-              </section>
-
-              <section className="lower-grid">
-                <article className="panel workflow-panel">
-                  <div className="panel-heading">
-                    <div>
-                      <h3>Research workflow</h3>
-                      <p>Planned project pipeline</p>
-                    </div>
-                    <span className="status-pill">IN PROGRESS</span>
-                  </div>
-                  {[
-                    "Circuit diagram generation",
-                    "Visual question creation",
-                    "Ground-truth verification",
-                    "Vision-language model testing",
-                    "Performance analysis",
-                  ].map((step, index) => (
-                    <div className="workflow-step" key={step}>
-                      <div className="step-number">{index + 1}</div>
-                      <span>{step}</span>
-                      <span className="step-status">Planned</span>
-                    </div>
-                  ))}
-                </article>
-
-                <article className="panel activity-panel">
-                  <div className="panel-heading">
-                    <div>
-                      <h3>Research notes</h3>
-                      <p>Project focus</p>
-                    </div>
-                  </div>
-                  <div className="empty-state">
-                    <div className="empty-icon">
-                      <BrainCircuit size={25} />
-                    </div>
-                    <strong>Visual connectivity reasoning</strong>
-                    <p>
-                      Study how AI models recognize components and reason
-                      about electrical connections in circuit diagrams.
-                    </p>
-                  </div>
-                </article>
-              </section>
-            </>
-            ) : activePage === "Generate Diagram" ? (
-  <GenerateDiagram />
-) : (
-  <section className="panel module-placeholder">
+             <Overview onNavigate={setActivePage} />
+           ) : activePage === "Generate Diagram" ? (
+             <GenerateDiagram />
+           ) : (
+             <section className="panel module-placeholder">
               <div className="empty-icon">
                 <PageIcon size={27} />
               </div>
