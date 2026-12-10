@@ -2,14 +2,10 @@
 
 **A visual reasoning evaluation platform for circuit diagrams.**
 
-DiagramIQ Research Studio is a research prototype built to explore how well multimodal AI models understand circuit diagrams and identify electrical connections.
+DiagramIQ is a research prototype built to explore how well multimodal AI models understand circuit diagrams and identify electrical connections.
 
 It brings together circuit datasets, visual question-based testing, evidence checking and AI model evaluation in one platform. The goal is to make it easier to test AI models, identify their mistakes and understand their performance.
 
-## 🚀 Project Links
-
-- **Live Demo:** `ADD_YOUR_VERCEL_LINK_HERE`
-- **GitHub Repository:** https://github.com/Suhhani/DiagramIQ
 
 > **Note:** The frontend is hosted on Vercel, while live AI evaluation currently runs locally using Ollama. The complete AI evaluation requires the backend and Ollama model to be running.
 
