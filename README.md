@@ -6,6 +6,9 @@ DiagramIQ is a research prototype built to explore how well multimodal AI models
 
 It brings together circuit datasets, visual question-based testing, evidence checking and AI model evaluation in one platform. The goal is to make it easier to test AI models, identify their mistakes and understand their performance.
 
+## 🚀 Live Demo
+https://youtu.be/z9W1rs7CQ4E
+
 
 > **Note:** The frontend is hosted on Vercel, while live AI evaluation currently runs locally using Ollama. The complete AI evaluation requires the backend and Ollama model to be running.
 
